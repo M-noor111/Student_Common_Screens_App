@@ -45,7 +45,7 @@ public class ForgotPasswordActivity extends AppCompatActivity {
             }
         });
 
-        // Back to Login
+        // Back to Log in
         tvBackLogin.setOnClickListener(v -> {
             Intent intent = new Intent(
                     ForgotPasswordActivity.this,
